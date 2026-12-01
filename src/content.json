@@ -15,11 +15,11 @@
       "hostedButtonId": "EAAMZV6CH4MLS"
     },
     "hallRentalEmail": "vippanchopra@yahoo.com",
-    "mapsEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3101.7!2d-76.9717!3d38.9897!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7c6b3b3b3b3b3%3A0x0!2s10001+Riggs+Rd%2C+Adelphi%2C+MD+20783!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus",
+    "mapsEmbed": "https://www.google.com/maps?q=10001+Riggs+Road,+Adelphi,+MD+20783&output=embed",
     "mapsDirections": "https://www.google.com/maps/dir/?api=1&destination=10001+Riggs+Road,+Adelphi,+MD+20783",
     "logo": "/logo.png",
-    "templeImage": " /images/temple.jpg",
-    "whatsappGroup": "https://chat.whatsapp.com/REPLACE_WITH_GROUP_LINK",
+    "templeImage": "/images/temple.jpg",
+    "whatsappGroup": "",
     "founded": "1988",
     "newBuildingYear": "2007"
   },
@@ -121,7 +121,7 @@
         "desc": "The ceremonies related with funerals — last rites. When death is imminent, gold, tulsi leaf, and Ganga water are placed in the mouth. The eldest son usually administers the last rites.",
         "document": {
           "title": "Anteshthi Last Rites Information",
-          "url": "/documents/UHJT Guidance for Funeral  Ceremony April 8, 2022.pdf"
+          "url": "/documents/UHJT%20Guidance%20for%20Funeral%20%20Ceremony%20April%208,%202022.pdf"
         }
       }
     ],
@@ -170,8 +170,7 @@
         "name": "Car Puja",
         "desc": "Vehicle blessing ceremony for safety and auspicious beginnings."
       }
-    ],
-    "priests": ["Pandit Pitamber Dutt Sharma", "Shri Ram Pandey"]
+    ]
   },
   "hallRental": {
     "images": [
@@ -260,11 +259,13 @@
       },
       {
         "title": "Dollar-A-Day Membership Notice",
-        "description": "Learn about our Dollar-A-Day membership program and its benefits to the temple community"
+        "description": "Learn about our Dollar-A-Day membership program and its benefits to the temple community",
+        "url": "/documents/DollarADay_Membership-NoticeFlyer.pdf"
       },
       {
         "title": "Auto Debit Authorization Form",
-        "description": "Set up automatic monthly debit for convenient recurring donations to support the temple"
+        "description": "Set up automatic monthly debit for convenient recurring donations to support the temple",
+        "url": "/documents/Dollars_a_day_auto_debit_form.pdf"
       }
     ],
     "submissionSteps": [
@@ -291,39 +292,55 @@
       "The mission also includes preserving and propagating Vedic, Sastra, Purana, and Hindu traditions, as well as instilling Sanatana Dharma ideals, culture, and heritage in future generations."
     ],
     "stats": [
-      { "value": "35+", "label": "Years of Service" },
-      { "value": "1000+", "label": "Community Members" },
-      { "value": "100+", "label": "Annual Events" },
-      { "value": "Daily", "label": "Morning & Evening Aarti" }
+      {
+        "value": "35+",
+        "label": "Years of Service"
+      },
+      {
+        "value": "1000+",
+        "label": "Community Members"
+      },
+      {
+        "value": "100+",
+        "label": "Annual Events"
+      },
+      {
+        "value": "Daily",
+        "label": "Morning & Evening Aarti"
+      }
     ],
     "ctaText": "This temple was created by the community for the community. Help us continue our mission by providing time, money, or simply by joining and being with us."
   },
   "trustees": [
-    { "name": "Dr. Bikram Paul", "role": "Chairman", "phone": "301-365-0503" },
+    {
+      "name": "Dr. Bikram Paul",
+      "role": "Chairman",
+      "phone": "(301) 365-0503"
+    },
     {
       "name": "Mr. Vippan Chopra",
       "role": "President & In-charge of Auditorium Services",
-      "phone": "202-369-2946"
+      "phone": "(202) 369-2946"
     },
     {
       "name": "Dr. Vikram Kushwaha",
       "role": "Vice President & In-charge of Maintenance",
-      "phone": "301-593-1753"
+      "phone": "(301) 593-1753"
     },
     {
       "name": "Mr. Ram Agarwal",
       "role": "Secretary & In-charge of Temple Religious Services",
-      "phone": "301-404-5258"
+      "phone": "(301) 404-5258"
     },
     {
       "name": "Mr. Shyam Bajpai",
       "role": "Treasurer",
-      "phone": "301-294-6030"
+      "phone": "(301) 294-6030"
     },
     {
       "name": "Mrs. Shukla Khanna",
       "role": "In-charge of Cultural Events",
-      "phone": "301-879-9708"
+      "phone": "(301) 879-9708"
     }
   ],
   "priests": [
@@ -403,17 +420,35 @@
   ],
   "events": [
     {
-      "id": "nov-01-satsang",
-      "date": "2026-11-01",
-      "day_of_week": "Sunday",
-      "time": "5:00 PM – 7:00 PM",
-      "title": "Sunday Satsang",
-      "description": "Sunday Satsang in the prayer hall. Priti Bhoj/Dinner served.",
+      "id": "dec-01-hanuman",
+      "date": "2026-12-01",
+      "day_of_week": "Tuesday",
+      "time": "7:00 PM – 8:00 PM",
+      "title": "Hanuman Ji Prayers, Sunderkaand Paath & Katha",
+      "description": "Hanuman Ji Prayers, Sunderkaand Paath and Katha, followed by Aarti. Kalabhairav Jayanti.",
       "highlighted": false
     },
     {
-      "id": "nov-03-hanuman",
-      "date": "2026-11-03",
+      "id": "dec-06-baba-balak-nath",
+      "date": "2026-12-06",
+      "day_of_week": "Sunday",
+      "time": "10:00 AM – 1:00 PM",
+      "title": "Special Sunday Daytime Satsang – Baba Balak Nath Anniversary",
+      "description": "Pooja, Bhajans, Kirtan, Katha and Aartis. Priti Bhoj served.",
+      "highlighted": true
+    },
+    {
+      "id": "dec-06-satsang",
+      "date": "2026-12-06",
+      "day_of_week": "Sunday",
+      "time": "5:00 PM – 7:00 PM",
+      "title": "Sunday Satsang",
+      "description": "Bhajans, Kirtan, Katha and Aartis. Priti Bhoj served.",
+      "highlighted": false
+    },
+    {
+      "id": "dec-08-hanuman",
+      "date": "2026-12-08",
       "day_of_week": "Tuesday",
       "time": "7:00 PM – 8:00 PM",
       "title": "Hanuman Ji Prayers, Sunderkaand Paath & Katha",
@@ -421,71 +456,53 @@
       "highlighted": false
     },
     {
-      "id": "nov-06-dhanteras",
-      "date": "2026-11-06",
-      "day_of_week": "Friday",
-      "time": "Time not specified",
-      "title": "Dhanteras",
-      "description": "Dhanteras, one of the five Diwali festivals listed by the temple.",
-      "highlighted": false
-    },
-    {
-      "id": "nov-07-naraka",
-      "date": "2026-11-07",
-      "day_of_week": "Saturday",
-      "time": "Time not specified",
-      "title": "Naraka Chaturdashi (Choti Diwali)",
-      "description": "Naraka Chaturdashi, also known as Choti Diwali; part of the five Diwali festivals listed by the temple.",
-      "highlighted": false
-    },
-    {
-      "id": "nov-08-diwali",
-      "date": "2026-11-08",
-      "day_of_week": "Sunday",
-      "time": "5:00 PM – 7:00 PM",
-      "title": "Diwali – Ganesh & Laxmi Pooja",
-      "description": "Diwali celebration with Ganesh and Laxmi Pooja, Chalisa, Bhajans, Aarti and Prasad. The temple closes at 7:00 PM following Aarti. No Priti Bhoj/Dinner will be served.",
-      "highlighted": true
-    },
-    {
-      "id": "nov-10-govardhan",
-      "date": "2026-11-10",
-      "day_of_week": "Tuesday",
-      "time": "6:30 PM – 8:00 PM",
-      "title": "Govardhan Puja & Hanuman Ji Prayers",
-      "description": "Govardhan Puja, Hanuman Ji Prayers, Bhajans and Aarti. 56 Bhog and Priti Bhoj served.",
-      "highlighted": true
-    },
-    {
-      "id": "nov-10-bhai-dooj",
-      "date": "2026-11-10",
-      "day_of_week": "Tuesday",
-      "time": "Time not specified",
-      "title": "Bhai Dooj",
-      "description": "Bhai Dooj, listed in the temple's November five-festivals-of-Diwali announcement.",
-      "highlighted": false
-    },
-    {
-      "id": "nov-14-hanuman",
-      "date": "2026-11-14",
+      "id": "dec-12-sunderkaand",
+      "date": "2026-12-12",
       "day_of_week": "Saturday",
       "time": "5:00 PM – 8:00 PM",
-      "title": "Hanuman Ji Pooja & Sunderkaand Paath",
-      "description": "Hanuman Ji Pooja and Sunderkaand Paath recitation, Kirtan and Bhajans. 8:00 PM Aarti followed by Priti Bhoj.",
+      "title": "Monthly Sunderkaand Paath",
+      "description": "Hanuman Ji Pooja followed by the entire recitation of Sunderkaand Paath. NEW. All are welcome to join the recitation. Priti Bhoj served.",
       "highlighted": false
     },
     {
-      "id": "nov-15-cultural",
-      "date": "2026-11-15",
+      "id": "dec-13-vivah-panchami",
+      "date": "2026-12-13",
       "day_of_week": "Sunday",
-      "time": "4:30 PM – 7:00 PM",
-      "title": "Diwali Cultural Program",
-      "description": "Diwali Cultural Program with Satsang, Aarti and Priti Bhoj. Free pre-registration by November 9, 2026. Children and adults are welcome to participate as singers, dancers or musicians. Performances should be appropriate for the Temple. Register by emailing or texting your name, phone number, email address, performance type, song title and duration to skkhanna15@yahoo.com ((240) 246-6028) or vijay11313@yahoo.com ((240) 432-8024).",
+      "time": "5:00 PM – 7:00 PM",
+      "title": "Vivah Panchami – Shri Ram–Sita Vivah Utsav",
+      "description": "Satsang, Ramayan Path, Bhajans and Aarti, celebrating the sacred wedding of Lord Ram and Mata Sita. Priti Bhoj served.",
       "highlighted": true
     },
     {
-      "id": "nov-17-hanuman",
-      "date": "2026-11-17",
+      "id": "dec-15-hanuman",
+      "date": "2026-12-15",
+      "day_of_week": "Tuesday",
+      "time": "7:00 PM – 8:00 PM",
+      "title": "Hanuman Ji Prayers, Sunderkaand Paath & Katha",
+      "description": "Hanuman Ji Prayers, Sunderkaand Paath and Katha, followed by Aarti. Dhanurmas begins.",
+      "highlighted": false
+    },
+    {
+      "id": "dec-19-gita-jayanti",
+      "date": "2026-12-19",
+      "day_of_week": "Saturday",
+      "time": "6:00 PM – 8:00 PM",
+      "title": "Gita Jayanti & Mokshada Ekadashi",
+      "description": "Bhagavad Gita Path/Recitation, Gita Pravachan, Kirtan and Bhajans, with 8:00 PM Aarti. All are welcome to join the Gita recitation; bring your Gita. Priti Bhoj served.",
+      "highlighted": true
+    },
+    {
+      "id": "dec-20-vaikuntha",
+      "date": "2026-12-20",
+      "day_of_week": "Sunday",
+      "time": "3:00 PM – 6:00 PM",
+      "title": "Vaikuntha Ekadashi & Maha Mantra Jaap (Joga)",
+      "description": "Bhajans, Katha and Aarti. 56 Bhog Prasad served after Aarti. Priti Bhoj served.",
+      "highlighted": true
+    },
+    {
+      "id": "dec-22-hanuman",
+      "date": "2026-12-22",
       "day_of_week": "Tuesday",
       "time": "7:00 PM – 8:00 PM",
       "title": "Hanuman Ji Prayers, Sunderkaand Paath & Katha",
@@ -493,74 +510,49 @@
       "highlighted": false
     },
     {
-      "id": "nov-20-tulsi",
-      "date": "2026-11-20",
+      "id": "dec-23-purnima",
+      "date": "2026-12-23",
+      "day_of_week": "Wednesday",
+      "time": "6:30 PM – 8:00 PM",
+      "title": "Margashirsha Purnima Satyanarayan Pooja & Katha – Dattatreya Jayanti",
+      "description": "Bhajans and Aartis. Priti Bhoj served.",
+      "highlighted": true
+    },
+    {
+      "id": "dec-25-christmas",
+      "date": "2026-12-25",
       "day_of_week": "Friday",
-      "time": "6:30 PM – 8:00 PM",
-      "title": "Tulsi Vivaha Ceremony & Devutthana Ekadashi",
-      "description": "Celebrate the sacred ceremonial wedding representing the divine union of Tulsi Mata (Holy Basil Plant/Goddess Lakshmi or Vrinda Devi) and Lord Vishnu or Krishna. Also celebrating Devutthana Ekadashi, which marks the waking of Lord Vishnu from his cosmic sleep and the end of Chaturmas. Priti Bhoj served.",
-      "highlighted": true
-    },
-    {
-      "id": "nov-22-satsang",
-      "date": "2026-11-22",
-      "day_of_week": "Sunday",
-      "time": "5:00 PM – 7:00 PM",
-      "title": "Sunday Satsang",
-      "description": "Sunday Satsang Pooja, Bhajans, Katha and Aartis. Priti Bhoj served.",
+      "time": "Time not specified",
+      "title": "Merry Christmas",
+      "description": "Season of peace and goodwill to all.",
       "highlighted": false
     },
     {
-      "id": "nov-24-kartik",
-      "date": "2026-11-24",
+      "id": "dec-27-mata-chowki",
+      "date": "2026-12-27",
+      "day_of_week": "Sunday",
+      "time": "5:00 PM – 7:00 PM",
+      "title": "Year-End Mata Chowki – Sunday Satsang",
+      "description": "Pooja, Bhajans, Katha and Aartis. Priti Bhoj served.",
+      "highlighted": true
+    },
+    {
+      "id": "dec-29-hanuman",
+      "date": "2026-12-29",
       "day_of_week": "Tuesday",
-      "time": "6:30 PM – 8:00 PM",
-      "title": "Kartik Purnima Satyanarayan Pooja, Dev Diwali & Guru Nanak Jayanti",
-      "description": "Kartik Purnima Satyanarayan Pooja and Katha, Hanuman Ji Prayers, Dev Diwali and Guru Nanak Jayanti observances, followed by Aartis. Priti Bhoj served.",
-      "highlighted": true
-    },
-
-    {
-      "id": "nov-29-satsang",
-      "date": "2026-11-29",
-      "day_of_week": "Sunday",
-      "time": "5:00 PM – 7:00 PM",
-      "title": "Sunday Satsang",
-      "description": "Sunday Satsang Pooja, Bhajans, Katha and Aartis. Priti Bhoj served.",
+      "time": "7:00 PM – 8:00 PM",
+      "title": "Hanuman Ji Prayers, Sunderkaand Paath & Katha",
+      "description": "Hanuman Ji Prayers, Sunderkaand Paath and Katha, followed by Aarti.",
       "highlighted": false
+    },
+    {
+      "id": "dec-31-akhand-ramayan",
+      "date": "2026-12-31",
+      "day_of_week": "Thursday",
+      "time": "9:00 AM (Dec 31) – 1:00 PM (Jan 1, 2027)",
+      "title": "Akhand Ramayana Paath – 24 Hours Non-Stop",
+      "description": "9 AM Pooja and 10 AM start of the non-stop recitation. Midnight Aarti. On Jan 1, 2027 the recitation continues, followed by Kirtan, Bhajans and Aarti, with Maha Prasad at 1 PM. Free pre-registration for readers, sponsors and volunteers is due by 12/23/2026. Email or text skkhanna15@yahoo.com ((240) 246-6028) or vijay11313@yahoo.com ((240) 432-8024) with the subject line 'Akhand Ramayana Reading Participation'. Arrive 30 minutes before your reading slot.",
+      "highlighted": true
     }
-  ],
-  "eventsNovember2026": {
-    "title": "Five Festivals of Diwali",
-    "intro": "Come & Celebrate with Us!",
-    "festivals": [
-      {
-        "date": "2026-11-06",
-        "day_of_week": "Friday",
-        "name": "Dhanteras"
-      },
-      {
-        "date": "2026-11-07",
-        "day_of_week": "Saturday",
-        "name": "Naraka Chaturdashi (Choti Diwali)"
-      },
-      {
-        "date": "2026-11-08",
-        "day_of_week": "Sunday",
-        "name": "Diwali (Lakshmi Puja)",
-        "description": "Festival of lights, honoring Goddess Lakshmi and Lord Ganesha."
-      },
-      {
-        "date": "2026-11-10",
-        "day_of_week": "Tuesday",
-        "name": "Govardhan Puja",
-        "description": "56 Bhog Prasad."
-      },
-      {
-        "date": "2026-11-10",
-        "day_of_week": "Tuesday",
-        "name": "Bhai Dooj"
-      }
-    ]
-  }
+  ]
 }
